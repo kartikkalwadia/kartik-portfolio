@@ -424,3 +424,7 @@
 }
 .background-music-toggle:focus-visible{outline:2px solid #d7bdff;outline-offset:3px}
 @media(max-width:680px){.background-music-toggle{right:12px;bottom:12px;padding:8px 11px;font-size:8px}}
+
+
+/* Video 3 custom thumbnail image */
+.pilates-cover{background:linear-gradient(180deg,rgba(8,3,16,.18),rgba(8,3,16,.08)),url("assets/images/photo%205.png") center/cover no-repeat;}
