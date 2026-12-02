@@ -17,6 +17,7 @@ document.querySelectorAll('.video-frame').forEach(frame=>{
     catch(err){console.warn('Video playback could not start. Use the player controls.',err);}
   });
   video.addEventListener('play',()=>cover.classList.add('is-hidden'));
+  video.addEventListener('pause',()=>{if(video.currentTime<=0.1)cover.classList.remove('is-hidden');});
   video.addEventListener('ended',()=>cover.classList.remove('is-hidden'));
 });
 
